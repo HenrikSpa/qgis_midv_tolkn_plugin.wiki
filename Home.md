@@ -1,5 +1,7 @@
 Welcome to the qgis_midv_tolkn_plugin wiki!
 
+The wiki describes the plugin version 0.6.2. Version 1.0.0 contains updates of the database schema and styles. 
+
 ## Introduktion
   1. Detta plugin installeras i samma meny som Midvatten-plugin en undermeny "Tolkningar":
 ![img](https://github.com/henrikspa/qgis_midv_tolkn_plugin/wiki/images/meny.png)
