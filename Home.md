@@ -2,16 +2,16 @@ Welcome to the qgis_midv_tolkn_plugin wiki!
 
 ## Introduktion
   1. Detta plugin installeras i samma meny som Midvatten-plugin en undermeny "Tolkningar":
-![img](https://github.com/jkall/qgis_midv_tolkn_plugin/wiki/images/meny.png)
+![img](https://github.com/henrikspa/qgis_midv_tolkn_plugin/wiki/images/meny.png)
 
   2. När man laddar tolkningslager får man följande lager och symbolik (OBSERVERA att befintlig grupp "Midvatten_TolkningsDB" kommer att tas bort från ditt QGIS-projek, inklusive alla i gruppen ingående lager):
-![img](https://github.com/jkall/qgis_midv_tolkn_plugin/wiki/images/lager_o_styles.png)
+![img](https://github.com/henrikspa/qgis_midv_tolkn_plugin/wiki/images/lager_o_styles.png)
 
   3. Notera att samtliga de spatiella lagren har ett fält "typ" som kopplas med "Value Relation" till motsvarande zz-tabeller, se:
-![img](https://github.com/jkall/qgis_midv_tolkn_plugin/wiki/images/VR_typ.png)
+![img](https://github.com/henrikspa/qgis_midv_tolkn_plugin/wiki/images/VR_typ.png)
 
   4. Lagret "gvflode" har även en koppling för fältet "intermag" till "zz_gvmag"."typ" (se figur)
-![img](https://github.com/jkall/qgis_midv_tolkn_plugin/wiki/images/VR_intermag.png)
+![img](https://github.com/henrikspa/qgis_midv_tolkn_plugin/wiki/images/VR_intermag.png)
 
 Ovanstående kopplingar ("Value Relations") motiveras av en inbyggd begränsning i databasen som gör att fälten "typ", och "gvflode"."intermag" inte får innehålla några andra värden än dem som förekommer i kopplade tabeller zz_...  Användaren kan däremot själv lägga till fler värden i zz_tabellerna.
 

@@ -1,7 +1,7 @@
 ## Angående tolkningsdatabasen
 Databasen och relationerna är inte strikta eller tvingande utan ger bara ett ramverk för hur hydrogeologiska förhållanden __kan__ beskrivas. Avsikten är att tolkningsmodellen ska användas för att beskriva ett specifikt grundvattenmagasin, till skillnad från beskrivning av grundvattenförhållanden inom någon särskild yta. 
 
-![img](https://github.com/jkall/qgis_midv_tolkn_plugin/wiki/images/ER_diagram.png)
+![img](https://github.com/henrikspa/qgis_midv_tolkn_plugin/wiki/images/ER_diagram.png)
 
 ## Konceptuell modell
 De centrala delarna i tolkningsdatabasen kan sägas motsvara ramverket för en konceptuell modell:
